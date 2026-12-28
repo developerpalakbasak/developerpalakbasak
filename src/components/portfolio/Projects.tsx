@@ -11,6 +11,17 @@ const Projects = () => {
     // Project data repository: Includes freelance work and personal full-stack projects
     const projects = [
         {
+            title: 'Forte Event Solutions',
+            titleQute: 'Freelance — Event Equipment Rental Platform',
+            description: 'Developed a modern full-stack web platform for Forte Event Solutions showcasing marquee tents, chair & table rentals, exhibition panels, and event equipment. Features categorized product catalogs, search functionality, direct inquiry channels, and an admin backend for managing listings.',
+            completionTime: '10 Days',
+            projectType: 'Freelance Project',
+            technologies: 'Next.js, Node.js, Express, MongoDB, Tailwind CSS, JWT',
+            imageSrc: '/forteeventsolutions.webp',
+            liveDemo: 'https://forteeventsolutions.com/',
+            github: ''
+        },
+        {
             title: 'Hutchinson APAC',
             titleQute: 'Freelance — HR Management System',
             description: 'Built a full-featured internal HR management and employee tracking platform for Hutchinson APAC. The system includes employee onboarding, attendance tracking, leave management, payroll processing, and role-based access control — all in a clean, modern dashboard.',
